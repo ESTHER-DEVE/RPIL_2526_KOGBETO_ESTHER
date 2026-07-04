@@ -1,0 +1,6 @@
+Flask==3.0.3
+Flask-SQLAlchemy==3.1.1
+
+# Décommentez selon la base de données choisie :
+# PyMySQL==1.1.1        # pour MySQL
+# psycopg2-binary==2.9.9  # pour PostgreSQL
